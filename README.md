@@ -2,10 +2,7 @@
 
 A zero-dependency Python 3 CLI (`rentroll_noi.py`) for multifamily and commercial real estate analysts, brokers, and borrowers to parse any standard rent roll CSV export and compute **Physical & Economic Occupancy, GPR, Loss-to-Lease, EGI, NOI, Going-In Cap Rate, Annual Debt Service, DSCR (with 1.25x lender PASS/FAIL flag), and 90-day lease rollover risk** — outputting clean **Markdown** or **JSON** underwriting summaries.
 
-> **Need a browser-local Excel rent roll workbook & lender-ready PDF underwriting package (with interactive DSCR stress tests and zero cloud uploads)?**
-> Try **[RentRollSheet (`https://rentroll.hanzilla.co`)](https://rentroll.hanzilla.co)** — 100% browser-local multifamily & CRE rent roll generator:
-> - [Free Excel Rent Roll Template & Generator](https://rentroll.hanzilla.co/rent-roll-template-excel)
-> - [Rental Property DSCR Calculator (Lender 1.25x Check)](https://rentroll.hanzilla.co/dscr-calculator-rental-property)
+> **Try it Free in Your Browser (100% Local, Zero Upload):** Build lender-ready multifamily & CRE Excel (`.xlsx`) rent roll workbooks, NOI/Cap Rate underwriting summaries, and interactive 1.25x DSCR stress-test PDFs without uploading tenant rolls to any server — a fast, zero-subscription alternative to ARGUS & RedIQ. Launch **[RentRollSheet (`https://rentroll.hanzilla.co`)](https://rentroll.hanzilla.co)** · [Excel Rent Roll Template](https://rentroll.hanzilla.co/rent-roll-template-excel) · [Rental Property DSCR Calculator](https://rentroll.hanzilla.co/dscr-calculator-rental-property)
 
 ## What It Computes
 
