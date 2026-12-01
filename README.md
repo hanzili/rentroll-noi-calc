@@ -4,6 +4,9 @@ A zero-dependency Python 3 CLI (`rentroll_noi.py`) for multifamily and commercia
 
 > **Try it Free in Your Browser (100% Local, Zero Upload):** Build lender-ready multifamily & CRE Excel (`.xlsx`) rent roll workbooks, NOI/Cap Rate underwriting summaries, and interactive 1.25x DSCR stress-test PDFs without uploading tenant rolls to any server — a fast, zero-subscription alternative to ARGUS & RedIQ. Launch **[RentRollSheet (`https://rentroll.hanzilla.co`)](https://rentroll.hanzilla.co)** · [Excel Rent Roll Template](https://rentroll.hanzilla.co/rent-roll-template-excel) · [Rental Property DSCR Calculator](https://rentroll.hanzilla.co/dscr-calculator-rental-property)
 
+> **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
+> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[RentRollSheet Free Demo](https://rentroll.hanzilla.co)** · **[One-Time Pack ($12, 25 exports, No Subscription)](https://buy.stripe.com/fZu8wReet1o18zi5CjgQE06)** · **[Firm Annual Unlimited ($179/yr, Stripe PDF Invoice)](https://buy.stripe.com/5kQ4gB9Yd2s5g1K8OvgQE07)**.
+
 ## What It Computes
 
 - **Occupancy:** Physical Occupancy (% of units occupied) and Economic Occupancy (In-Place Rent ÷ GPR).
